@@ -13,7 +13,7 @@ By moving the template files into their own folder, the root of our themes could
 
 
 We can also set up WordPress more like an MVC framework by using our built in function 'tidyt_render()' or by using a 3rd party plugin like the fantastic Timber plugin. Now our theme could look like this:
-![http://kylejenningsdesign.com/wp-content/uploads/2016/04/Screen-Shot-2016-04-04-at-1.46.52-PM.png](http://kylejenningsdesign.com/wp-content/uploads/2016/04/Screen-Shot-2016-04-04-at-1.46.52-PM-300x240.png)
+![http://kylejenningsdesign.com/wp-content/uploads/2016/04/Screen-Shot-2016-04-04-at-1.46.52-PM.png](http://kylejenningsdesign.com/wp-content/uploads/2016/04/Screen-Shot-2016-04-04-at-1.46.52-PM.png)
 
 New Templates## 
 Tidy Templates adds 2 new types of templates. File name specific post type templates, and intelligent pagination templates. Our new template hierarchy is much larger as shown below, (new templates are colored orange):
