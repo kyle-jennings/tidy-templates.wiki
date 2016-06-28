@@ -43,8 +43,12 @@ tidyt_render( 'post', $data);
 
 The function tidyt_render() accepts 2 arguments:
 
-* view name -a single value (string) of the filename for the view to send the data too, or an array of filenames (strings). tidyt_render will look through the list and use the first file it finds 
-* the data - a key/value array (associative array) – tidyt_render will extract the values in the array, so they can be used by their key name. ie – ‘title’ can be used as $title, or a single variable (any type)  - you’ll have to access this as $data in the view
+* view name
+..* a single value (string) of the filename for the view to send the data too
+..* or an array of filenames (strings). tidyt_render will look through the list and use the first file it finds 
+* the data
+..* a key/value array (associative array) – tidyt_render will extract the values in the array, so they can be used by their key name. ie – ‘title’ can be used as $title
+..* a single variable (any type)  - you’ll have to access this as $data in the view
 
 ## The View
 Now in the view, just echo out the variables. So, using the “title” value in the above example we could add something like this in the post.php
@@ -60,10 +64,10 @@ For a more comprehensive example check out some examples on github.
 
 * [https://github.com/kyle-jennings/tidy-templates-demo/blob/vc/controllers/single.php](Controller for a single post)
 * [https://github.com/kyle-jennings/tidy-templates-demo/blob/vc/views/single.php](View for a single post)
-* [header](https://github.com/kyle-jennings/tidy-templates-demo/blob/vc/views/single.php#L3)
-* [footer](https://github.com/kyle-jennings/tidy-templates-demo/blob/vc/views/single.php#L20)
-* [template part](https://github.com/kyle-jennings/tidy-templates-demo/blob/vc/views/single.php#L8)
-* [comments](https://github.com/kyle-jennings/tidy-templates-demo/blob/vc/views/single.php#L10)
-* [sidebar](https://github.com/kyle-jennings/tidy-templates-demo/blob/vc/views/single.php#L19)
+..* [header](https://github.com/kyle-jennings/tidy-templates-demo/blob/vc/views/single.php#L3)
+..* [footer](https://github.com/kyle-jennings/tidy-templates-demo/blob/vc/views/single.php#L20)
+..* [template part](https://github.com/kyle-jennings/tidy-templates-demo/blob/vc/views/single.php#L8)
+..* [comments](https://github.com/kyle-jennings/tidy-templates-demo/blob/vc/views/single.php#L10)
+..* [sidebar](https://github.com/kyle-jennings/tidy-templates-demo/blob/vc/views/single.php#L19)
 
 Did you notice the line where we render the comments? We are passing in some data called $comments_data to that view to unpackage and display. A good practice is to package that up in the controller to keep all logic out of the views.
