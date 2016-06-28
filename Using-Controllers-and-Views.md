@@ -55,6 +55,7 @@ The function tidyt_render() accepts 2 arguments:
 Now in the view, just echo out the variables. So, using the “title” value in the above example we could add something like this in the post.php
 
 `<h1> <?php echo $title; ?></h1>`
+
 The view is also here you want to include the header, footer, and sidebars. You can use the tidyt_render() function to include those files. It’s a good practice to package up data for the included files right in the controller. See below for examples.
 
 The view is also here you want to include the header, footer, and sidebars. You can use the tidyt_render() function to include those files. It’s a good practice to package up data for the included files right in the controller. See below for examples.
