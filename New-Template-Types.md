@@ -4,7 +4,10 @@ Did you know that wordpress has templates for paged feeds? After page 1 of an ar
 
 Tidy Templates provides <em>feed specific paged support</em>, so every feed can have it's own paged template. Furthermore, you can specify templates for specific page numbers, and to take it further, this plugin will use the highest number paged template found if the current page isn't found.
 
-For example. If you have 20 pages of the custom post type of "recipes" and we have the following template files: archive-recipes.php, recipe-paged.php, recipe-paged-5.php, recipe-paged-15.php.
+
+### For example. 
+
+If you have 20 pages of the custom post type of "recipes" and we have the following template files: archive-recipes.php, recipe-paged.php, recipe-paged-5.php, recipe-paged-15.php.
 
 The chart below shows which pages will use which templates.  Notice that every page 15 and later uses the recipe-paged-15.php file because that is the highest available paged template
 ![](http://kylejenningsdesign.com/wp-content/uploads/2016/06/page15.png)
