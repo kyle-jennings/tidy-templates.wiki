@@ -5,14 +5,19 @@ In your theme root, create folder “templates” (note: name it whatever you wa
 
 Now open the wp-config.php file and create a constant called “WP_TEMPLATE_DIRECTORY” and set its value to “templates”
 
-`define(‘WP_TEMPLATE_DIRECTORY’, ‘templates’);`
+```php
+define(‘WP_TEMPLATE_DIRECTORY’, ‘templates’);
+```
 
 Remember that valid themes must include the following files at minimum: functions.php, style.css, and index.php. WordPress will always fallback on index.php to load pages, so this is where we add our hook to our moved templates:
 
 Now take all the templates files and move them to the new “templates” folder.  Finally, create a new index.php file in the root of the theme folder and add the following code:
 
-`if( function_exists('tidyt_template'))`
-    `tidyt_template();`
+```php
+<?php
+if( function_exists('tidyt_template'))
+    tidyt_template();
+```
 
 
 ## A couple things to remember
