@@ -1,7 +1,3 @@
-* First ordered list item
-* Another item
-⋅⋅* Unordered sub-list
-
 Like Django and Rails, we can separate our logic from presentation too. Add another constant to the wp-config.php file : ‘WP_VIEWS_DIRECTORY’ and set it to “views”:
 
 ```php
@@ -48,7 +44,11 @@ tidyt_render( 'post', $data);
 The function tidyt_render() accepts 2 arguments:
 
 * view name
+* --a single value (string) of the filename for the view to send the data too
+* --or an array of filenames (strings). tidyt_render will look through the list and use the first file it finds 
 * the data
+* -- a key/value array (associative array) – tidyt_render will extract the values in the array, so they can be used by their key name. ie – ‘title’ can be used as $title
+* -- a single variable (any type) – you’ll have to access this as $data in the view
 
 ## The View
 Now in the view, just echo out the variables. So, using the “title” value in the above example we could add something like this in the post.php
