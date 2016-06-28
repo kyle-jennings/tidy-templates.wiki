@@ -15,23 +15,22 @@ So for example. The single.php template (in controllers) collects data about a p
 * ect
 
 Use whatever method you want to collect that data and package it up into an key/value (associative) array like so:
-
-`<?php`
-`global $post;`
+```php
+<?php
+global $post;
  
-`$title = $post->post_title;`
-`$author_id = $post->post_author;`
-`$author_name = get_the_author_meta('display_name', $author_id);`
-`$date = date("M j, Y", $post->post_date);`
-`$content = $post->post_content;`
+$title = $post->post_title;
+$author_id = $post->post_author;
+$author_name = get_the_author_meta('display_name', $author_id);
+$date = date("M j, Y", $post->post_date);
+$content = $post->post_content;
  
-`$data = array(`
-    `'title' => $title,`
-    `'author_name' => $author_name,`
-    `'date' => $date,`
-    `'content' => $content`
-`);`
-
+$data = array(
+    'title' => $title,
+    'author_name' => $author_name,
+    'date' => $date,
+    'content' => $content
+); ```
 
 Now that we have everything packaged up in to the $data array, lets send it to our view:
 
