@@ -1,3 +1,7 @@
+* First ordered list item
+* Another item
+⋅⋅* Unordered sub-list
+
 Like Django and Rails, we can separate our logic from presentation too. Add another constant to the wp-config.php file : ‘WP_VIEWS_DIRECTORY’ and set it to “views”:
 
 ```php
