@@ -18,4 +18,5 @@ We can also set up WordPress more like an MVC framework by using our built in fu
 New Templates## 
 Tidy Templates adds 2 new types of templates. File name specific post type templates, and intelligent pagination templates. Our new template hierarchy is much larger as shown below, (new templates are colored orange):
 
-![](http://kylejenningsdesign.com/wp-content/uploads/2016/04/new-template-hirearchy-1024x284.png)
+![http://kylejenningsdesign.com/wp-content/uploads/2016/04/new-template-hirearchy.png](http://kylejenningsdesign.com/wp-content/uploads/2016/04/new-template-hirearchy-1024x284.png)
+[Full size](http://kylejenningsdesign.com/wp-content/uploads/2016/04/new-template-hirearchy.png)
