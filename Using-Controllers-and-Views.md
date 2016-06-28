@@ -33,7 +33,6 @@ Use whatever method you want to collect that data and package it up into an key/
 `);`
 
 
-
 Now that we have everything packaged up in to the $data array, lets send it to our view:
 
 `<?php
