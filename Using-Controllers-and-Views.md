@@ -1,7 +1,7 @@
 Like Django and Rails, we can separate our logic from presentation too. Add another constant to the wp-config.php file : ‘WP_VIEWS_DIRECTORY’ and set it to “views”:
 
-`<?php`
-`define('WP_VIEWS_DIRECTORY', 'views');`
+`<?php
+define('WP_VIEWS_DIRECTORY', 'views');`
 
 Don’t forget to create another folder in the theme root called “views”.  Now it gets a little complicated here, for each file in the "controllers" folder we will need a corresponding file in "views" to send the data to. What we will be doing is, collecting the data we want to display in the “controller” files (the old templates) and we will be sending them over to the “views” files (must be php files) to be displayed.
 
@@ -16,26 +16,27 @@ So for example. The single.php template (in controllers) collects data about a p
 
 Use whatever method you want to collect that data and package it up into an key/value (associative) array like so:
 
-`<?php`
-`global $post;`
+`<?php
+`global $post;
  
-`$title = $post->post_title;`
-`$author_id = $post->post_author;`
-`$author_name = get_the_author_meta('display_name', $author_id);`
-`$date = date("M j, Y", $post->post_date);`
-`$content = $post->post_content;`
+`$title = $post->post_title;
+`$author_id = $post->post_author;
+`$author_name = get_the_author_meta('display_name', $author_id);
+`$date = date("M j, Y", $post->post_date);
+`$content = $post->post_content;
  
-`$data = array(`
-`'title' => $title,`
-`'author_name' => $author_name,`
-`'date' => $date,`
-`'content' => $content`
-`);`
+`$data = array(
+`'title' => $title,
+`'author_name' => $author_name,
+`'date' => $date,
+`'content' => $content
+`);
+
 
 Now that we have everything packaged up in to the $data array, lets send it to our view:
 
-`<?php`
-`tidyt_render( 'post', $data);`
+`<?php
+tidyt_render( 'post', $data);`
 
 The function tidyt_render() accepts 2 arguments:
 
