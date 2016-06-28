@@ -1,7 +1,9 @@
 Like Django and Rails, we can separate our logic from presentation too. Add another constant to the wp-config.php file : ‘WP_VIEWS_DIRECTORY’ and set it to “views”:
 
-`<?php
-define('WP_VIEWS_DIRECTORY', 'views');`
+```php
+<?php
+define('WP_VIEWS_DIRECTORY', 'views');
+```
 
 Don’t forget to create another folder in the theme root called “views”.  Now it gets a little complicated here, for each file in the "controllers" folder we will need a corresponding file in "views" to send the data to. What we will be doing is, collecting the data we want to display in the “controller” files (the old templates) and we will be sending them over to the “views” files (must be php files) to be displayed.
 
@@ -34,8 +36,10 @@ $data = array(
 
 Now that we have everything packaged up in to the $data array, lets send it to our view:
 
-`<?php
-tidyt_render( 'post', $data);`
+```php
+<?php
+tidyt_render( 'post', $data);
+```
 
 The function tidyt_render() accepts 2 arguments:
 
