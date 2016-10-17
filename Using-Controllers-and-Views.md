@@ -32,11 +32,12 @@ $data = array(
     'author_name' => $author_name,
     'date' => $date,
     'content' => $content
-); ```
+); 
+```
 
 Now that we have everything packaged up in to the $data array, lets send it to our view:
 
-```php
+``` php
 <?php
 tidyt_render( 'post', $data);
 ```
