@@ -11,7 +11,6 @@ define('WP_TEMPLATE_DIRECTORY', 'templates');
 
 Remember that valid themes must include the following files at minimum: functions.php, style.css, and index.php. WordPress will always fallback on index.php to load pages, so this is where we add our hook to our moved templates:
 
-Now take all the templates files and move them to the new “templates” folder.  Finally, create a new index.php file in the root of the theme folder and add the following code:
 
 ```php
 <?php
@@ -19,9 +18,11 @@ if( function_exists('tidyt_template'))
     tidyt_template();
 ```
 
+Now take all your template files and move them to the new “templates” folder.
 
 ## A couple things to remember
-You’ll need to use the same template names as you would in a standard WordPress install, Tidy Templates just moves the location of the templates.
+You’ll need to use the same template names as you would in a standard WordPress install, Tidy Templates just moves the location of the templates.  A list of valid filenames can be found in the [WordPress documentation](https://codex.wordpress.org/Theme_Development#Template_Files_List).
+
 
 You will also need to use some new template tags in place of the default WordPress tags:
 
