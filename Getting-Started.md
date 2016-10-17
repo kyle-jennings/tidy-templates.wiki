@@ -21,10 +21,12 @@ if( function_exists('tidyt_template'))
 Now take all your template files and move them to the new “templates” folder.
 
 ## A couple things to remember
+
+### File names
 You’ll need to use the same template names as you would in a standard WordPress install, Tidy Templates just moves the location of the templates.  A list of valid filenames can be found in the [WordPress documentation](https://codex.wordpress.org/Theme_Development#Template_Files_List).
 
-
-You will also need to use some new template tags in place of the default WordPress tags:
+### Template tags
+Wordpress's default template tags to load template parts (such as headers and footers) are all redundant and hardcode the expected location of said files so we must replace them.
 
 * get_header() => tidyt_get_header()
 * get_footer() =>tidyt_get_footer()
