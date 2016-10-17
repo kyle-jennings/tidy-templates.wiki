@@ -7,15 +7,19 @@ Tidy Templates provides <em>feed specific paged support</em>, so every feed can
 
 ### For example. 
 
-If you have 20 pages of the custom post type of "recipes" and we have the following template files: archive-recipes.php, recipe-paged.php, recipe-paged-5.php, recipe-paged-15.php.
+You have 20 pages of the custom post type of "recipes" and the following template files: 
+* archive-recipes.php 
+* recipe-paged.php 
+* recipe-paged-5.php
+* recipe-paged-15.php.
 
-The chart below shows which pages will use which templates.  Notice that every page 15 and later uses the recipe-paged-15.php file because that is the highest available paged template
+The chart below shows which pages will use which templates.  Notice that every page after 14 uses the **recipe-paged-15.php** file because that is the highest numbered available template
 ![](http://kylejenningsdesign.com/wp-content/uploads/2016/06/page15.png)
 &nbsp;
 
 &nbsp;
 
-If recipe-paged-15.php was missing, then recipe-paged-5.php would be used for all pages from 5 and later.
+If recipe-paged-15.php was missing, then recipe-paged-5.php would be used for all pages, 5 and later.
 ![](http://kylejenningsdesign.com/wp-content/uploads/2016/06/page5.png)
 
 If recipe-paged-5.php was missing, then recipe-paged.php would be used for all pages (after the first page of course) and if recipe-paged.php is not found, we continue to travel up the hierarchy and use archive-receipes.php, then archive.php ect.
