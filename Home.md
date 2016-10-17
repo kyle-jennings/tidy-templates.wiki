@@ -28,11 +28,8 @@ theme-name/
 
 Doesn't that look nice?
 
-
-
-I find this to be particularly useful when using the terrific [Timber plugin](http://upstatement.com/timber/). With Timber and this plugin, we could have a folder called **'views'** (for the timber files) and another called **'controllers'**. This would let collect your data in a "controller" where all the messy logic happens, and then pipe that data over to the "view" to be presented.  
-
-Tidy Templates also provides a way to use views as well, but both methods would help you organize your theme even further like so:
+## Separating Logic and Presentation
+Moving your templates to their own folder is just the beginning.  Tidy Templates also provides a way to collect your data in the WordPress template ( or a "controller") where all the messy logic happens, and then pipe that data over to the "view" to be presented.  So now, your theme could be even more organized:
 
 ```
 ├── theme-name/
@@ -61,6 +58,9 @@ Tidy Templates also provides a way to use views as well, but both methods would 
 ├── index.php
 ├── functions.php
 ```
+
+If you dont want to use PHP in your view, the [Timber plugin](http://upstatement.com/timber/) is a great templating framework that compliments Tidy Templates nicely.
+
 
 ## New Templates
 
