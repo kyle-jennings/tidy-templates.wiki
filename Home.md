@@ -1,22 +1,71 @@
-# Welcome to the Tidy Templates wiki!
+### About
 
-By default, WordPress looks for template files in the root of the theme folder and only the root of the theme folder.  Requiring template files to live in the theme root is not ideal and forces developers to pollute their theme and doesn’t follow any established file organization best practices.
+By default, Wordpress looks for template files in the root of the theme folder and only the root of the theme folder. Wordpress also only supports a limited (albeit satisfactory) set of templates.
 
-WordPress also only supports a limited set of templates.
+Requiring template files to live in the theme root is not ideal as it forces developers to pollute their theme and doesn't follow any established file organization best practices.
 
-Tidy Templates fixes both those issues.
+By moving the template files into their own folder, the root of our themes could be as clean as:
 
-## Organizing your templates
-By moving the template files into their own folder, the root of our themes could be as clean and simple as:
+```
+theme-name/
+|───lib/
+|   ├── function files
+|
+|── css/
+|── js/
+|
+|── controllers/
+|   ├── index.php
+|   ├── archive.php
+|   ├── single.php
+|   ├── page.php
+|   ├── ect.php
+|
+├── style.css
+├── index.php
+├── functions.php
+```
 
-![http://kylejenningsdesign.com/wp-content/uploads/2016/04/Screen-Shot-2016-04-04-at-1.26.49-PM.png](http://kylejenningsdesign.com/wp-content/uploads/2016/04/Screen-Shot-2016-04-04-at-1.26.49-PM.png)
+Doesn't that look nice?
 
 
-We can also set up WordPress more like an MVC framework by using our built in function 'tidyt_render()' or by using a 3rd party plugin like the fantastic Timber plugin. Now our theme could look like this:
-![http://kylejenningsdesign.com/wp-content/uploads/2016/04/Screen-Shot-2016-04-04-at-1.46.52-PM.png](http://kylejenningsdesign.com/wp-content/uploads/2016/04/Screen-Shot-2016-04-04-at-1.46.52-PM.png)
 
-New Templates## 
-Tidy Templates adds 2 new types of templates. File name specific post type templates, and intelligent pagination templates. Our new template hierarchy is much larger as shown below, (new templates are colored orange):
+I find this to be particularly useful when using the terrific [Timber plugin](http://upstatement.com/timber/). With Timber and this plugin, we could have a folder called **'views'** (for the timber files) and another called **'controllers'**. This would let collect your data in a "controller" where all the messy logic happens, and then pipe that data over to the "view" to be presented.  Tidy Templates also provides a way to use views as well, but both methods would help you organize your theme even further like so:
 
-![http://kylejenningsdesign.com/wp-content/uploads/2016/04/new-template-hirearchy.png](http://kylejenningsdesign.com/wp-content/uploads/2016/04/new-template-hirearchy-1024x284.png)
-[Full size](http://kylejenningsdesign.com/wp-content/uploads/2016/04/new-template-hirearchy.png)
+```
+├── theme-name/
+|───lib/
+|   ├── function files
+|
+|── css/
+|── js/
+|
+|── controllers/
+|   ├── index.php
+|   ├── archive.php
+|   ├── single.php
+|   ├── page.php
+|   ├── ect.php
+|
+|
+|───views/
+|   ├── index.php
+|   |── archive.php
+|   |── single.php
+|   |── page.php
+|   |── ect.php
+|
+├── style.css
+├── index.php
+├── functions.php
+```
+
+## New Templates
+
+I also added logic for two additional templates: template specific pagination and filename matched custom post type templates.
+
+![the old template hirearchy](https://raw.githubusercontent.com/kyle-jennings/tidy-templates/master/img/old%20template%20hirearchy.png)
+
+To this:
+![my new template hirearchy](https://raw.githubusercontent.com/kyle-jennings/tidy-templates/master/img/new%20template%20hirearchy.png)
+
