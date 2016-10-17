@@ -6,7 +6,7 @@ In your theme root, create folder “templates” (note: name it whatever you wa
 Now open the wp-config.php file and create a constant called “WP_TEMPLATE_DIRECTORY” and set its value to “templates”
 
 ```php
-define(‘WP_TEMPLATE_DIRECTORY’, ‘templates’);
+define('WP_TEMPLATE_DIRECTORY', 'templates');
 ```
 
 Remember that valid themes must include the following files at minimum: functions.php, style.css, and index.php. WordPress will always fallback on index.php to load pages, so this is where we add our hook to our moved templates:
