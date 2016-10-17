@@ -29,7 +29,6 @@ You will also need to use some new template tags in place of the default WordPre
 * get_footer() =>tidyt_get_footer()
 * get_sidebar() => tidyt_get_sidebar()
 * get_template_part() => tidyt_get_template_part()
-* comments_template() => tidyt_comments_template()
 * get_search_form() => tidyt_get_search_form()
 
 Don’t worry, the work exactly the same as the default template tags and accept the same arguments. [Click here for an example](https://github.com/kyle-jennings/tidy-templates-demo/blob/move-templates/templates/page.php#L23)
